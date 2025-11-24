@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVerse</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- ✅ Home Section Starts -->
+  <section id="home" class="vh-100 position-relative">
+    <!-- ✅ Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+      <div class="container">
+        <a class="navbar-brand fs-3" href="#">🎬<span class="cineverse-title">CINEVERSE</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto nav-links">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nowplaying">Now Playing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#languages">Languages</a></li>
+            <li class="nav-item"><a class="nav-link" href="#movieofday">Movie of the Day</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-search"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- ✅ Hero / Video Carousel Section (NO NESTED <section>!) -->
+    <div id="carouselExample" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-inner h-100">
+        <!-- Slide 1 -->
+        <div class="carousel-item active" data-bs-interval="15000">
+          <video class="d-block w-100" autoplay loop muted playsinline>
+            <source src="./vedio/action.mp4" type="video/mp4">
+          </video>
+          <div class="carousel-caption">
+            <h5>Action Packed</h5>
+            <p>Feel the rush of thrilling stunts and epic battles.</p>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-item" data-bs-interval="15000">
+          <video class="d-block w-100" autoplay loop muted playsinline>
+            <source src="./vedio/romance.mp4" type="video/mp4">
+          </video>
+          <div class="carousel-caption">
+            <h5>Romantic Vibes</h5>
+            <p>Heartfelt moments and love stories in motion.</p>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-item" data-bs-interval="15000">
+          <video class="d-block w-100" autoplay loop muted playsinline>
+            <source src="./vedio/horror.mp4" type="video/mp4">
+          </video>
+          <div class="carousel-caption">
+            <h5>Horror Chills</h5>
+            <p>Spine-tingling suspense and atmospheric dread.</p>
+          </div>
+        </div>
+        <!-- Slide 4 -->
+        <div class="carousel-item" data-bs-interval="15000">
+          <video class="d-block w-100" autoplay loop muted playsinline>
+            <source src="./vedio/comedy.mp4" type="video/mp4">
+          </video>
+          <div class="carousel-caption">
+            <h5>Comedy Moments</h5>
+            <p>Laughter is just a play button away!</p>
+          </div>
+        </div>
+      </div>
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+<section id="nowplaying" class="content-section bg-dark text-white">
+  <div class="container py-5 text-center">
+    <h2 class="section-title mb-5">Now Playing</h2>
+    <div class="row justify-content-center">
+      <!-- Titanic -->
+      <div class="col-lg-4 col-md-6 cols-sm-12 mb-4">
+        <div class="movie-card animated-card">
+          <img src="./images/titanic.jpg" alt="Titanic" class="img-fluid movie-poster">
+          <h5 class="movie-title">Titanic</h5>
+          <p class="movie-genre">Romance • Drama</p>
+          <div class="rating">⭐⭐⭐⭐⭐</div>
+          <a href="#" class="btn btn-warning mt-2">Watch Now</a>
+          <a href="https://www.youtube.com/watch?v=kVrqfYjkTdQ" target="_blank"
+            class="btn btn-outline-light btn-sm mt-2">
+            Watch Trailer
+          </a>
+        </div>
+      </div>
+      <!-- John Wick 4 -->
+      <div class="col-lg-4 col-md-6 cols-sm-12  mb-4">
+        <div class="movie-card animated-card">
+          <img src="./images/john wick.jpg" alt="John Wick 4" class="img-fluid movie-poster">
+          <h5 class="movie-title">John Wick: Chapter 4</h5>
+          <p class="movie-genre">Action • Thriller</p>
+          <div class="rating">⭐⭐⭐⭐⭐</div>
+          <a href="#" class="btn btn-warning mt-2">Watch Now</a>
+          <a href="https://www.youtube.com/watch?v=qEVUtrk8_B4" target="_blank"
+            class="btn btn-outline-light btn-sm mt-2">
+            Watch Trailer
+          </a>
+        </div>
+      </div>
+      <!-- The Nun -->
+      <div class="col-lg-4 col-md-6 cols-sm-12 mb-4">
+        <div class="movie-card animated-card">
+          <img src="./images/nun.jpg" alt="The Nun" class="img-fluid movie-poster">
+          <h5 class="movie-title">The Nun</h5>
+          <p class="movie-genre">Horror • Supernatural</p>
+          <div class="rating">⭐⭐⭐⭐☆</div>
+          <a href="#" class="btn btn-warning mt-2">Watch Now</a>
+          <a href="https://www.youtube.com/watch?v=pzD9zGcUNrw" target="_blank"
+            class="btn btn-outline-light btn-sm mt-2">
+            Watch Trailer
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="languages" class="py-5 text-white">
+  <div class="container">
+    <h2 class="text-center section-title glow">Languages</h2>
+    <!-- Tabs for Languages -->
+    <ul class="nav nav-tabs" id="languageTab" role="tablist">
+      <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#malayalam">
+          Malayalam
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#english">
+          English
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#hindi">
+          Hindi
+        </button>
+      </li>
+    </ul>
+    <!-- Genre Buttons for Each Language -->
+    <div class="tab-content">
+      <!-- Malayalam -->
+      <div class="tab-pane fade show active" id="malayalam">
+        <div class="text-center genre-section">
+          <h4 class="genre-title">Select Genre</h4>
+          <div class="genre-grid">
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#mlComedy">
+              <i class="fas fa-laugh"></i> Comedy
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#mlRomance">
+              <i class="fas fa-heart"></i> Romance
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#mlAction">
+              <i class="fas fa-fist-raised"></i> Action
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#mlHorror">
+              <i class="fas fa-ghost"></i> Horror
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- English -->
+      <div class="tab-pane fade" id="english">
+        <div class="text-center genre-section">
+          <h4 class="genre-title">Select Genre</h4>
+          <div class="genre-grid">
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#engComedy">
+              <i class="fas fa-laugh"></i> Comedy
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#engRomance">
+              <i class="fas fa-heart"></i> Romance
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#engAction">
+              <i class="fas fa-fist-raised"></i> Action
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#engHorror">
+              <i class="fas fa-ghost"></i> Horror
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Hindi -->
+      <div class="tab-pane fade" id="hindi">
+        <div class="text-center genre-section">
+          <h4 class="genre-title">Select Genre</h4>
+          <div class="genre-grid">
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#hiComedy">
+              <i class="fas fa-laugh"></i> Comedy
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#hiRomance">
+              <i class="fas fa-heart"></i> Romance
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#hiAction">
+              <i class="fas fa-fist-raised"></i> Action
+            </button>
+            <button class="genre-btn floating" data-bs-toggle="modal" data-bs-target="#hiHorror">
+              <i class="fas fa-ghost"></i> Horror
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Malayalam Comedy Modal -->
+<div class="modal fade" id="mlComedy" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Malayalam - Comedy</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/cid moosa.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">CID Moosa<br><small>(2003)</small></p>
+          </div>
+          <div>
+            <img src="./images/kilukkam.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Kilukkam<br><small>(1991)</small></p>
+          </div>
+          <div>
+            <img src="./images/parakkum thalika.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Parakkum Thalika<br><small>(2001)</small></p>
+          </div>
+          <div>
+            <img src="./images/two countries.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Two Countries<br><small>(2015)</small></p>
+          </div>
+          <div>
+            <img src="./images/vettam.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Vettam<br><small>(2004)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Malayalam romantic Modal -->
+<div class="modal fade" id="mlRomance" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Malayalam - Romance</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/thattathin marayath.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Thattathin Marayathu<br><small>(2012)</small></p>
+          </div>
+          <div>
+            <img src="./images/annayum rasoolum.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Annayum Rasoolum<br><small>(2013)</small></p>
+          </div>
+          <div>
+            <img src="./images/moitheeen.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Ennu Ninte Moideen<br><small>(2015)</small></p>
+          </div>
+          <div>
+            <img src="./images/premam.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Premam<br><small>(2015)</small></p>
+          </div>
+          <div>
+            <img src="./images/soofim sujatha.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Sufiyum Sujatayum<br><small>(2020)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Malayalam action Modal -->
+<div class="modal fade" id="mlAction" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Malayalam - Action</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/marco.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Marco<br><small>(2024)</small></p>
+          </div>
+          <div>
+            <img src="./images/gymkhana.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Alappuzha gymkhana<br><small>(2025)</small></p>
+          </div>
+          <div>
+            <img src="./images/aavesham.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Aavesham<br><small>(2024)</small></p>
+          </div>
+          <div>
+            <img src="./images/thallumala.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Thallumaala<br><small>(2022)</small></p>
+          </div>
+          <div>
+            <img src="./images/pani.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">pani<br><small>(2024)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Malayalam horror Modal -->
+<div class="modal fade" id="mlHorror" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Malayalam - Horror</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/bramayugam.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Bramayugam<br><small>(2024)</small></p>
+          </div>
+          <div>
+            <img src="./images/boothakalam.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Bhoothakalam<br><small>(2022)</small></p>
+          </div>
+          <div>
+            <img src="./images/manichithrathaazhu.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Manichitrathazhu <br><small>(1993)</small></p>
+          </div>
+          <div>
+            <img src="./images/pheonix.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Pheonix <br><small>(2023)</small></p>
+          </div>
+          <div>
+            <img src="./images/anandhabadram.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Anandabhadram<br><small>(2005)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- english Comedy Modal -->
+<div class="modal fade" id="engComedy" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">English - Comedy</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/little rascals.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">The Little Rascals<br><small>(1994)</small></p>
+          </div>
+          <div>
+            <img src="./images/home alone.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Home Alone<br><small>(1990)</small></p>
+          </div>
+          <div>
+            <img src="./images/shes the man.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">She's the Man<br><small>(2006)</small></p>
+          </div>
+          <div>
+            <img src="./images/babys day out.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Baby's Day Out <br><small>(1994)</small></p>
+          </div>
+          <div>
+            <img src="./images/hangover.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">The Hangover<br><small>(2009)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- english Romance Modal -->
+<div class="modal fade" id="engRomance" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">English - Romance</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/notebook.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">The Notebook<br><small>(2004)</small></p>
+          </div>
+          <div>
+            <img src="./images/after.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">After<br><small>(2019)</small></p>
+          </div>
+          <div>
+            <img src="./images/titanic.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2"> Titanic<br><small>(1997)</small></p>
+          </div>
+          <div>
+            <img src="./images/about time.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">About Time<br><small>(2013)</small></p>
+          </div>
+          <div>
+            <img src="./images/fault in our stars.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">The Fault in Our Stars<br><small>(2014)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- english action Modal -->
+<div class="modal fade" id="engAction" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">English - Action</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/mission impossible.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Mission impossible 1<br><small>(1996)</small></p>
+          </div>
+          <div>
+            <img src="./images/nobody.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Nobody<br><small>(2021)</small></p>
+          </div>
+          <div>
+            <img src="./images/matrix.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">The Matrix<br><small>(1999)</small></p>
+          </div>
+          <div>
+            <img src="./images/spiderman.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Spider-Man<br><small>(2002)</small></p>
+          </div>
+          <div>
+            <img src="./images/john wick.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">John Wick<br><small>(2014)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- english Horror Modal -->
+<div class="modal fade" id="engHorror" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">English - Horror</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/evil dead.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Evil Dead Rise<br><small>(2023)</small></p>
+          </div>
+          <div>
+            <img src="./images/it.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">It<br><small>(2017)</small></p>
+          </div>
+          <div>
+            <img src="./images/exorcist.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">The Exorcist<br><small>(1973)</small></p>
+          </div>
+          <div>
+            <img src="./images/final destination.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Final Destination<br><small>(2000)</small></p>
+          </div>
+          <div>
+            <img src="./images/conjuring.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">The conjuring<br><small>(2013)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Hindi comedy Modal -->
+<div class="modal fade" id="hiComedy" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Hindi - Comedy</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/3 idiots.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">3 idiots<br><small>(2009)</small></p>
+          </div>
+          <div>
+            <img src="./images/chennai express.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Chennai Express<br><small>(2013)</small></p>
+          </div>
+          <div>
+            <img src="./images/pk.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">PK<br><small>(2014)</small></p>
+          </div>
+          <div>
+            <img src="./images/bhool bhullaya.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Bhool Bhulaiyaa<br><small>(2007)</small></p>
+          </div>
+          <div>
+            <img src="./images/hera pheri.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Hera Pheri<br><small>(2000)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Hindi romance Modal -->
+<div class="modal fade" id="hiRomance" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Hindi - Romance</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/di bachera.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Dil Bechara<br><small>(2020)</small></p>
+          </div>
+          <div>
+            <img src="./images/sanam teri kasam.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Sanam Teri Kasam<br><small>(2016)</small></p>
+          </div>
+          <div>
+            <img src="./images/ashiqui2.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Aashiqui 2<br><small>(2013)</small></p>
+          </div>
+          <div>
+            <img src="./images/laila majnu.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Laila Majnu<br><small>(2018)</small></p>
+          </div>
+          <div>
+            <img src="./images/ae dil he mushkil.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Ae Dil Hai Mushkil <br><small>(2016)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Hindi action Modal -->
+<div class="modal fade" id="hiAction" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Hindi - Action</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/kill.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Kill<br><small>(2023)</small></p>
+          </div>
+          <div>
+            <img src="./images/dangal.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Dangal<br><small>(2016)</small></p>
+          </div>
+          <div>
+            <img src="./images/ek villain.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Ek Villain<br><small>(2014)</small></p>
+          </div>
+          <div>
+            <img src="./images/pathaan.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Pathaan<br><small>(2023)</small></p>
+          </div>
+          <div>
+            <img src="./images/raazi.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Raazi<br><small>(2018)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Hindi horror Modal -->
+<div class="modal fade" id="hiHorror" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-warning">
+      <div class="modal-header">
+        <h5 class="modal-title text-warning">Hindi - Horror</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex overflow-auto gap-4 flex-nowrap text-center">
+          <div>
+            <img src="./images/shaithaan.jpg" class="popup-poster" alt="movie1">
+            <p class="mt-2">Shaitaan<br><small>(2024)</small></p>
+          </div>
+          <div>
+            <img src="./images/tumbbad.jpg" class="popup-poster" alt="movie2">
+            <p class="mt-2">Tumbbad<br><small>(2018)</small></p>
+          </div>
+          <div>
+            <img src="./images/bulbull.jpg" class="popup-poster" alt="movie3">
+            <p class="mt-2">Bulbbul<br><small>(2020)</small></p>
+          </div>
+          <div>
+            <img src="./images/stree.jpg" class="popup-poster" alt="movie4">
+            <p class="mt-2">Stree<br><small>(2018)</small></p>
+          </div>
+          <div>
+            <img src="./images/dybbuk.jpg" class="popup-poster" alt="movie5">
+            <p class="mt-2">Dybbuk<br><small>(2021)</small></p>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-warning">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Movie of the Day -->
+<section id="movieofday" class="content-section bg-dark text-white">
+  <div class="container">
+    <h2 class="section-title text-center"> Movie of the Day</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow-lg border border-warning">
+          <img src="./images/inter.jpg" class="card-img-top movieofday-img" alt="Interstellar">
+          <div class="card-body bg-black text-white">
+            <h4 class="card-title text-warning">Interstellar</h4>
+            <p class="card-text">
+              In a future where Earth is becoming uninhabitable, a group of astronauts travel through a wormhole in
+              search of a new home for humanity. A stunning journey across time, space, and love.
+            </p>
+            <p><strong>Genre:</strong> Sci-Fi, Adventure, Drama</p>
+            <!-- Buttons side by side -->
+            <div class="d-flex gap-3">
+              <a href="#" class="btn btn-warning">🍿 Watch Now</a>
+              <a href="https://www.youtube.com/watch?v=zSWdZVtXT7E" target="_blank" class="btn btn-outline-warning">▶
+                Watch Trailer</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="content-section bg-black text-white">
+  <div class="container">
+    <h2 class="section-title text-center"> Contact Us</h2>
+    <form class="contact-form bg-dark p-4 rounded shadow-lg mx-auto" style="max-width: 600px;">
+      <div class="mb-3">
+        <label for="name" class="form-label text-warning">Name</label>
+        <input type="text" class="form-control border-warning bg-transparent text-white" id="name" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label text-warning">Email</label>
+        <input type="email" class="form-control border-warning bg-transparent text-white" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label text-warning">Message</label>
+        <textarea class="form-control border-warning bg-transparent text-white" id="message" rows="4"
+          required></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="btn btn-warning px-4 py-2">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+<!-- Follow Us Section -->
+<section id="followus" class="content-section bg-dark text-white text-center">
+  <div class="container">
+    <h2 class="section-title">Follow Us</h2>
+    <div class="d-flex justify-content-center gap-4 mt-4">
+      <a href="https://instagram.com" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://facebook.com" target="_blank" class="social-icon">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" class="social-icon">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p>&copy; 2025 CineVerse. Crafted with <span style="color:#ffae00">&hearts;</span> by Aisha Nazreen.</p>
+  </div>
+</footer>
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
